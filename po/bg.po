@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the slapt-get package.
-#
+# 
 # Translators:
 # Georgi Georgiev (RacerBG) <g.georgiev.shumen@gmail.com>, 2015-2016
 # Victor Keranov <victor_keranov@mail.bg>, 2006
@@ -12,12 +12,11 @@ msgstr ""
 "POT-Creation-Date: 2026-10-18 22:38-0400\n"
 "PO-Revision-Date: 2012-09-17 21:34+0000\n"
 "Last-Translator: Victor Keranov <victor_keranov@mail.bg>, 2006\n"
-"Language-Team: Bulgarian (http://app.transifex.com/jaos/slapt-get/language/"
-"bg/)\n"
-"Language: bg\n"
+"Language-Team: Bulgarian (http://app.transifex.com/jaos/slapt-get/language/bg/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Language: bg\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #, c-format
@@ -459,9 +458,7 @@ msgstr "Получаване на ChangeLog.txt [%s]..."
 
 #, c-format
 msgid "Sources failed to download, correct sources and rerun --update\n"
-msgstr ""
-"Неуспех при изтеглянето на източниците, поправете източниците и стартирайте "
-"отново --update\n"
+msgstr "Неуспех при изтеглянето на източниците, поправете източниците и стартирайте отново --update\n"
 
 #, c-format
 msgid "Delete %s ? [y/N]"
@@ -571,13 +568,11 @@ msgstr "Няма достатъчно свободно място в %s\n"
 
 #, c-format
 msgid "After unpacking %.1f%s disk space will be freed.\n"
-msgstr ""
-"След разархивиране %.1f%s от дисковото пространство ще бъде освободено.\n"
+msgstr "След разархивиране %.1f%s от дисковото пространство ще бъде освободено.\n"
 
 #, c-format
 msgid "After unpacking %.1f%s of additional disk space will be used.\n"
-msgstr ""
-"След разархивиране %.1f%s от дисковото пространство ще бъде използвано.\n"
+msgstr "След разархивиране %.1f%s от дисковото пространство ще бъде използвано.\n"
 
 msgid "Do you want to continue? [y/N] "
 msgstr "Желаете ли да продължите? [y(да)/N(НЕ)] "

@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the slapt-get package.
-#
+# 
 # Translators:
 # Copyright (C) 2004, 2005-2006
 # Hugo Carvalho <hugokarvalho@hotmail.com>, 2014,2026
@@ -14,14 +14,12 @@ msgstr ""
 "POT-Creation-Date: 2026-10-18 22:38-0400\n"
 "PO-Revision-Date: 2012-09-17 21:34+0000\n"
 "Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>, 2014,2026\n"
-"Language-Team: Portuguese (Portugal) (http://app.transifex.com/jaos/slapt-"
-"get/language/pt_PT/)\n"
-"Language: pt_PT\n"
+"Language-Team: Portuguese (Portugal) (http://app.transifex.com/jaos/slapt-get/language/pt_PT/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % "
-"1000000 == 0 ? 1 : 2;\n"
+"Language: pt_PT\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
 #, c-format
 msgid "Failed to open %s\n"
@@ -153,8 +151,7 @@ msgstr "Erro ao resolver o diretório de trabalho [%s]\n"
 
 #, c-format
 msgid "Please update permissions on %s or run with appropriate privileges\n"
-msgstr ""
-"Atualize as permissões em %s ou execute com as privilégios apropriadas\n"
+msgstr "Atualize as permissões em %s ou execute com as privilégios apropriadas\n"
 
 #, c-format
 msgid "An implementation of the Debian APT system to Slackware\n"
@@ -560,15 +557,9 @@ msgstr[2] "%d a remover "
 #, c-format
 msgid "%d not upgraded.\n"
 msgid_plural "%d not upgraded.\n"
-msgstr[0] ""
-"%d não atualizado.\n"
-"\n"
-msgstr[1] ""
-"%d não atualizados.\n"
-"\n"
-msgstr[2] ""
-"%d não atualizados.\n"
-"\n"
+msgstr[0] "%d não atualizado.\n\n"
+msgstr[1] "%d não atualizados.\n\n"
+msgstr[2] "%d não atualizados.\n\n"
 
 #, c-format
 msgid "Need to get %.1f%s/%.1f%s of archives.\n"
@@ -576,9 +567,7 @@ msgstr "Tem que obter %.1f%s/%.1f%s de arquivos.\n"
 
 #, c-format
 msgid "Need to get %.1f%s of archives.\n"
-msgstr ""
-"Tem que obter %.1f%s de arquivos.\n"
-"\n"
+msgstr "Tem que obter %.1f%s de arquivos.\n\n"
 
 #, c-format
 msgid "You don't have enough free space in %s\n"
@@ -586,9 +575,7 @@ msgstr "Não possui espaço suficiente em %s.\n"
 
 #, c-format
 msgid "After unpacking %.1f%s disk space will be freed.\n"
-msgstr ""
-"Depois de desempacotar, será economizado %.1f%s de espaço em disco.\n"
-"\n"
+msgstr "Depois de desempacotar, será economizado %.1f%s de espaço em disco.\n\n"
 
 #, c-format
 msgid "After unpacking %.1f%s of additional disk space will be used.\n"
@@ -603,21 +590,15 @@ msgstr "Abortar\n"
 
 #, c-format
 msgid "%s-%s is to be removed\n"
-msgstr ""
-"%s-%s vai ser removido\n"
-"\n"
+msgstr "%s-%s vai ser removido\n\n"
 
 #, c-format
 msgid "%s-%s is to be installed\n"
-msgstr ""
-"%s-%s vai ser instalado\n"
-"\n"
+msgstr "%s-%s vai ser instalado\n\n"
 
 #, c-format
 msgid "%s-%s is to be upgraded to version %s\n"
-msgstr ""
-"%s-%s vai ser atualizado para a versão %s\n"
-"\n"
+msgstr "%s-%s vai ser atualizado para a versão %s\n\n"
 
 #, c-format
 msgid "Preparing to install %s-%s\n"
@@ -629,9 +610,7 @@ msgstr "A preparar substituição de  %s-%s por %s-%s\n"
 
 #, c-format
 msgid "%s, which is to be installed, conflicts with %s\n"
-msgstr ""
-"%s, que vai ser instalado, entra em conflito com %s\n"
-"\n"
+msgstr "%s, que vai ser instalado, entra em conflito com %s\n\n"
 
 #, c-format
 msgid "Installed %s conflicts with %s\n"

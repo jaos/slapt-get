@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the slapt-get package.
-#
+# 
 # Translators:
 # Henrique Pinto <henrique.pinto@kdemail.net>, 2004
 # Sérgio Surkamp <surkamp@gmail.com>, 2008,2010
@@ -14,14 +14,12 @@ msgstr ""
 "POT-Creation-Date: 2026-10-18 22:38-0400\n"
 "PO-Revision-Date: 2012-09-17 21:34+0000\n"
 "Last-Translator: The Cat, 2023\n"
-"Language-Team: Portuguese (Brazil) (http://app.transifex.com/jaos/slapt-get/"
-"language/pt_BR/)\n"
-"Language: pt_BR\n"
+"Language-Team: Portuguese (Brazil) (http://app.transifex.com/jaos/slapt-get/language/pt_BR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % "
-"1000000 == 0 ? 1 : 2;\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
 #, c-format
 msgid "Failed to open %s\n"
@@ -153,8 +151,7 @@ msgstr ""
 
 #, c-format
 msgid "Please update permissions on %s or run with appropriate privileges\n"
-msgstr ""
-"Por favor atualize as permissões em %s ou rode com privilégio apropriado\n"
+msgstr "Por favor atualize as permissões em %s ou rode com privilégio apropriado\n"
 
 #, c-format
 msgid "An implementation of the Debian APT system to Slackware\n"
@@ -185,9 +182,7 @@ msgid "[pkg name(s)] - install specified pkg(s)"
 msgstr "[nome do(s) pacote(s)] - instala pacote(s) especificado(s)"
 
 msgid "[disk set(s)] - install specified disk set(s)"
-msgstr ""
-"[conjunto(s) de disco(s)] - instalar o(s) conjunto(s) de disco(s) "
-"especificado"
+msgstr "[conjunto(s) de disco(s)] - instalar o(s) conjunto(s) de disco(s) especificado"
 
 msgid "[pkg name(s)] - remove specified pkg(s)"
 msgstr "[nome do(s) pacote(s)] - remove pacote(s) especificado(s)"
@@ -196,9 +191,7 @@ msgid "[pkg name(s)] - show pkg(s) description"
 msgstr "[nome(s) do(s) pacote(s)] - apresenta a descrição do(s) pacote(s)"
 
 msgid "[pkg name(s)] - show pkg(s) installed files"
-msgstr ""
-"[nome(s) do(s) pacote(s)] - apresenta os arquivos instalados pelo(s) "
-"pacote(s)"
+msgstr "[nome(s) do(s) pacote(s)] - apresenta os arquivos instalados pelo(s) pacote(s)"
 
 msgid "[expression] - search available pkgs"
 msgstr "[expressão] - busca por pacotes disponíveis"
@@ -467,8 +460,7 @@ msgstr "Descarregando o ChangeLog.txt [%s]..."
 
 #, c-format
 msgid "Sources failed to download, correct sources and rerun --update\n"
-msgstr ""
-"Falha no descarregamento, corrija os fontes e rode novamente o --update\n"
+msgstr "Falha no descarregamento, corrija os fontes e rode novamente o --update\n"
 
 #, c-format
 msgid "Delete %s ? [y/N]"
@@ -571,14 +563,11 @@ msgstr[2] "%d não serão atualizados.\n"
 
 #, c-format
 msgid "Need to get %.1f%s/%.1f%s of archives.\n"
-msgstr ""
-"É necessário fazer o descarregamento de %.1f%s/%.1f%s de arquivos "
-"comprimidos.\n"
+msgstr "É necessário fazer o descarregamento de %.1f%s/%.1f%s de arquivos comprimidos.\n"
 
 #, c-format
 msgid "Need to get %.1f%s of archives.\n"
-msgstr ""
-"É necessário fazer o descarregamento de %.1f%s de arquivos comprimidos.\n"
+msgstr "É necessário fazer o descarregamento de %.1f%s de arquivos comprimidos.\n"
 
 #, c-format
 msgid "You don't have enough free space in %s\n"

@@ -1,9 +1,9 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the slapt-get package.
-#
+# 
 # Translators:
-# Davidmp <medipas@gmail.com>, 2016
+# Davidmp <medipas@gmail.com>, 2016,2026
 # Davidmp <medipas@gmail.com>, 2016,2026
 msgid ""
 msgstr ""
@@ -11,13 +11,12 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-18 22:38-0400\n"
 "PO-Revision-Date: 2012-09-17 21:34+0000\n"
-"Last-Translator: Davidmp <medipas@gmail.com>, 2016\n"
-"Language-Team: Catalan (http://app.transifex.com/jaos/slapt-get/language/"
-"ca/)\n"
-"Language: ca\n"
+"Last-Translator: Davidmp <medipas@gmail.com>, 2016,2026\n"
+"Language-Team: Catalan (http://app.transifex.com/jaos/slapt-get/language/ca/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Language: ca\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #, c-format
@@ -146,13 +145,11 @@ msgstr "Ha fallat construir el directori de treball [%s]\n"
 
 #, c-format
 msgid "Failed to resolve working directory [%s]\n"
-msgstr "No s'ha pogut resoldre el directori de treball [%s]\n"
+msgstr "Ha fallat resoldre el directori de treball [%s]\n"
 
 #, c-format
 msgid "Please update permissions on %s or run with appropriate privileges\n"
-msgstr ""
-"Si us plau, actualitzeu els permisos a %s o executeu-ho amb els privilegis "
-"apropiats.\n"
+msgstr "Si us plau, actualitzeu els permisos a %s o executeu-ho amb els privilegis apropiats.\n"
 
 #, c-format
 msgid "An implementation of the Debian APT system to Slackware\n"
@@ -379,11 +376,11 @@ msgstr "regex ha fallat a [%s]\n"
 
 #, c-format
 msgid "regex failed to parse name from [%s]\n"
-msgstr ""
+msgstr "regex no ha pogut analitzar el nom de [%s]\n"
 
 #, c-format
 msgid "Invalid package priority: %s\n"
-msgstr ""
+msgstr "Prioritat del paquet no vàlida: %s\n"
 
 #, c-format
 msgid "regexec failed to parse location\n"
@@ -395,8 +392,7 @@ msgstr "Ubicació del paquet no vàlida: %s\n"
 
 #, c-format
 msgid "getline reached EOF attempting to read location\n"
-msgstr ""
-"getline ha arribat al final del fitxer (EOF) intentant llegir la ubicació\n"
+msgstr "getline ha arribat al final del fitxer (EOF) intentant llegir la ubicació\n"
 
 #, c-format
 msgid "regexec failed to parse size_c\n"
@@ -404,8 +400,7 @@ msgstr "regexec no ha pogut analitzar la mida_c\n"
 
 #, c-format
 msgid "getline reached EOF attempting to read size_c\n"
-msgstr ""
-"getline ha arribat al final del fitxer (EOF) intentant llegir la mida_c\n"
+msgstr "getline ha arribat al final del fitxer (EOF) intentant llegir la mida_c\n"
 
 #, c-format
 msgid "regexec failed to parse size_u\n"
@@ -413,8 +408,7 @@ msgstr "regexec no ha pogut analitzar la mida d'_u\n"
 
 #, c-format
 msgid "getline reached EOF attempting to read size_u\n"
-msgstr ""
-"getline ha arribat al final del fitxer (EOF) intentant llegir la mida_u\n"
+msgstr "getline ha arribat al final del fitxer (EOF) intentant llegir la mida_u\n"
 
 #, c-format
 msgid "md5 sum too long\n"
@@ -464,8 +458,7 @@ msgstr "Es recupera ChangeLog.txt [%s]..."
 
 #, c-format
 msgid "Sources failed to download, correct sources and rerun --update\n"
-msgstr ""
-"Ha fallat baixar les fonts, corregiu-les i torneu a executar \"--update\".\n"
+msgstr "Ha fallat baixar les fonts, corregiu-les i torneu a executar \"--update\".\n"
 
 #, c-format
 msgid "Delete %s ? [y/N]"
@@ -579,8 +572,7 @@ msgstr "Després de desempaquetar-ho, s'alliberaran %.1f%s d'espai de disc.\n"
 
 #, c-format
 msgid "After unpacking %.1f%s of additional disk space will be used.\n"
-msgstr ""
-"Després de desempaquetar-ho, s'usaran %.1f%s d'espai de disc addicional.\n"
+msgstr "Després de desempaquetar-ho, s'usaran %.1f%s d'espai de disc addicional.\n"
 
 msgid "Do you want to continue? [y/N] "
 msgstr "Voleu continuar? [s/N]"

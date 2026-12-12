@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the slapt-get package.
-#
+# 
 # Translators:
 # Angelinux <angel.microchip@gmail.com>, 2009-2011
 # seacat <seacat.linux@gmail.com>, 2012
@@ -14,14 +14,12 @@ msgstr ""
 "POT-Creation-Date: 2026-10-18 22:38-0400\n"
 "PO-Revision-Date: 2012-09-17 21:34+0000\n"
 "Last-Translator: seacat <seacat.linux@gmail.com>, 2012\n"
-"Language-Team: Spanish (Spain) (http://app.transifex.com/jaos/slapt-get/"
-"language/es_ES/)\n"
-"Language: es_ES\n"
+"Language-Team: Spanish (Spain) (http://app.transifex.com/jaos/slapt-get/language/es_ES/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? "
-"1 : 2;\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
 #, c-format
 msgid "Failed to open %s\n"
@@ -48,8 +46,7 @@ msgid "Failed to calloc\n"
 msgstr "Falló calloc\n"
 
 msgid "MD5 checksum mismatch, override with --no-md5"
-msgstr ""
-"No hay coincidencia de sumas de verificación MD5, invalidar con --no-md5"
+msgstr "No hay coincidencia de sumas de verificación MD5, invalidar con --no-md5"
 
 msgid "Missing MD5 checksum, override with --no-md5"
 msgstr "Falta la suma de verificación MD5, invalidar con --no-md5"
@@ -154,9 +151,7 @@ msgstr ""
 
 #, c-format
 msgid "Please update permissions on %s or run with appropriate privileges\n"
-msgstr ""
-"Por favor, actualice los permisos de %s o ejecútelo con los privilegios "
-"adecuados\n"
+msgstr "Por favor, actualice los permisos de %s o ejecútelo con los privilegios adecuados\n"
 
 #, c-format
 msgid "An implementation of the Debian APT system to Slackware\n"
@@ -187,15 +182,13 @@ msgid "[pkg name(s)] - install specified pkg(s)"
 msgstr "[nombre(s) de paquete(s)] - instalar el/los paquete(s) especificado(s)"
 
 msgid "[disk set(s)] - install specified disk set(s)"
-msgstr ""
-"[juego(s) de disco(s)] - instalar el/los joego(s) de disco(s) especificado(s)"
+msgstr "[juego(s) de disco(s)] - instalar el/los joego(s) de disco(s) especificado(s)"
 
 msgid "[pkg name(s)] - remove specified pkg(s)"
 msgstr "[nombre(s) de paquete(s)] - eliminar el/los paquete(s) especificado(s)"
 
 msgid "[pkg name(s)] - show pkg(s) description"
-msgstr ""
-"[nombre(s) de paquete(s)] - mostrar la descripción del / de los paquete(s)"
+msgstr "[nombre(s) de paquete(s)] - mostrar la descripción del / de los paquete(s)"
 
 msgid "[pkg name(s)] - show pkg(s) installed files"
 msgstr "[nombre(s) de paquete(s)] - mostrar el/los paquete(s) instalado(s)"
@@ -401,8 +394,7 @@ msgstr ""
 
 #, c-format
 msgid "getline reached EOF attempting to read location\n"
-msgstr ""
-"getline encontró el final de archivo (EOF) al tratar de leer la ubicación\n"
+msgstr "getline encontró el final de archivo (EOF) al tratar de leer la ubicación\n"
 
 #, c-format
 msgid "regexec failed to parse size_c\n"
@@ -468,9 +460,7 @@ msgstr "Recuperando ChangeLog.txt [%s]..."
 
 #, c-format
 msgid "Sources failed to download, correct sources and rerun --update\n"
-msgstr ""
-"Las fuentes fallaron al descargar, corregir las fuentes y ejecutar "
-"nuevamente --update\n"
+msgstr "Las fuentes fallaron al descargar, corregir las fuentes y ejecutar nuevamente --update\n"
 
 #, c-format
 msgid "Delete %s ? [y/N]"
@@ -589,9 +579,7 @@ msgstr "Después de descomprimir, se liberarán %.1f%s de espacio en disco.\n"
 
 #, c-format
 msgid "After unpacking %.1f%s of additional disk space will be used.\n"
-msgstr ""
-"Después de descomprimir, se usará un adicional de %.1f%s de espacio en "
-"disco.\n"
+msgstr "Después de descomprimir, se usará un adicional de %.1f%s de espacio en disco.\n"
 
 msgid "Do you want to continue? [y/N] "
 msgstr "¿Desea continuar? [y/N] "

@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the slapt-get package.
-#
+# 
 # Translators:
 # Copyright (C) 2004, 2005
 # gapan <vlahavas@gmail.com>, 2012
@@ -16,10 +16,10 @@ msgstr ""
 "PO-Revision-Date: 2012-09-17 21:34+0000\n"
 "Last-Translator: gapan <vlahavas@gmail.com>, 2012\n"
 "Language-Team: Greek (http://app.transifex.com/jaos/slapt-get/language/el/)\n"
-"Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #, c-format
@@ -89,8 +89,7 @@ msgid "Not Verified: missing CRL"
 msgstr "Δεν πιστοποιήθηκε: δεν βρέθηκε λίστα αναλκηθέντων πιστοποιητικών (CRL)"
 
 msgid "Not Verified: CRL too old"
-msgstr ""
-"Δεν πιστοποιήθηκε: η λίστα ανακληθέντων πιστοποιητικών (CRL) είναι πολύ παλιά"
+msgstr "Δεν πιστοποιήθηκε: η λίστα ανακληθέντων πιστοποιητικών (CRL) είναι πολύ παλιά"
 
 msgid "Not Verified: bad policy"
 msgstr "Δεν πιστοποιήθηκε: κακή πολιτική"
@@ -153,9 +152,7 @@ msgstr ""
 
 #, c-format
 msgid "Please update permissions on %s or run with appropriate privileges\n"
-msgstr ""
-"Παρακαλώ αναβαθμίστε τα δικαιώματα στο %s ή εκτελέστε με τα απαραίτητα "
-"δικαιώματα\n"
+msgstr "Παρακαλώ αναβαθμίστε τα δικαιώματα στο %s ή εκτελέστε με τα απαραίτητα δικαιώματα\n"
 
 #, c-format
 msgid "An implementation of the Debian APT system to Slackware\n"
@@ -464,9 +461,7 @@ msgstr "Ανάκτηση του ChangeLog.txt [%s]..."
 
 #, c-format
 msgid "Sources failed to download, correct sources and rerun --update\n"
-msgstr ""
-"Αποτυχία πηγών για λήψη αρχείων, διορθώστε τις πηγές και επανεκτελέστε το --"
-"update\n"
+msgstr "Αποτυχία πηγών για λήψη αρχείων, διορθώστε τις πηγές και επανεκτελέστε το --update\n"
 
 #, c-format
 msgid "Delete %s ? [y/N]"
