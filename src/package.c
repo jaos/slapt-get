@@ -251,8 +251,9 @@ slapt_vector_t *slapt_parse_packages_txt(FILE *pkg_list_fh)
 
                 /* checked after the workaround rewrite above, because the
                  * rewrite can re-introduce ".." (e.g. "./pasture." -> "..");
-                 * locations are used to build download paths */
-                if (strstr(tmp_pkg->location, "..") != NULL) {
+                 * locations are used to build download paths, so an absolute
+                 * location or a ".." component escapes the working dir */
+                if (tmp_pkg->location[0] == '/' || strstr(tmp_pkg->location, "..") != NULL) {
                     fprintf(stderr, gettext("Invalid package location: %s\n"), tmp_pkg->location);
                     slapt_pkg_t_free(tmp_pkg);
                     continue;

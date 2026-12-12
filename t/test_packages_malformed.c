@@ -423,6 +423,13 @@ START_TEST(test_path_traversal_rejected)
         "PACKAGE DESCRIPTION:\n"
         "good: test\n"
         "\n"
+        "PACKAGE NAME:  evilabs-1.0-x86_64-1.txz\n"
+        "PACKAGE LOCATION:  /etc\n"
+        "PACKAGE SIZE (compressed):  1 K\n"
+        "PACKAGE SIZE (uncompressed):  2 K\n"
+        "PACKAGE DESCRIPTION:\n"
+        "evilabs: test\n"
+        "\n"
         "PACKAGE NAME:  good-1.0-x86_64-1.txz\n"
         "PACKAGE LOCATION:  ./slackware64/l\n"
         "PACKAGE SIZE (compressed):  1 K\n"
@@ -434,7 +441,7 @@ START_TEST(test_path_traversal_rejected)
     slapt_vector_t *pkgs = parse_record(record);
     ck_assert(pkgs != NULL);
     ck_assert_msg(pkgs->size == 1,
-        "expected 1 package (traversal name and version rejected), got %u",
+        "expected 1 package (traversal name, version, and absolute location rejected), got %u",
         pkgs ? pkgs->size : 0);
     slapt_pkg_t *pkg = pkgs->items[0];
     ck_assert_msg(strcmp(pkg->name, "good") == 0, "name: %s", pkg->name);
