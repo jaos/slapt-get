@@ -37,6 +37,7 @@ static void required_by(const slapt_vector_t *avail,
 static void slapt_pkg_t_free_version_parts(struct slapt_pkg_version_parts *parts);
 /* uncompress compressed package data */
 static FILE *slapt_gunzip_file(const char *file_name, FILE *dest_file);
+static bool slapt_pkg_field_has_path_traversal(const char *field);
 
 #ifdef SLAPT_HAS_GPGME
 /* check if signature is unauthenticated by "acceptable" reasons */
@@ -63,6 +64,11 @@ slapt_vector_t *slapt_get_available_pkgs(const slapt_config_t *global_config)
     list->sorted = true;
 
     return list;
+}
+
+static bool slapt_pkg_field_has_path_traversal(const char *field)
+{
+    return (strstr(field, "/") != NULL || strstr(field, "..") != NULL);
 }
 
 slapt_vector_t *slapt_parse_packages_txt(FILE *pkg_list_fh)
@@ -141,6 +147,13 @@ slapt_vector_t *slapt_parse_packages_txt(FILE *pkg_list_fh)
 
         if (tmp_pkg->name == NULL) {
             fprintf(stderr, gettext("regex failed to parse name from [%s]\n"), getline_buffer);
+            slapt_pkg_t_free(tmp_pkg);
+            continue;
+        }
+
+        if (slapt_pkg_field_has_path_traversal(tmp_pkg->name) ||
+            slapt_pkg_field_has_path_traversal(tmp_pkg->version)) {
+            fprintf(stderr, gettext("Invalid package name or version: %s\n"), getline_buffer);
             slapt_pkg_t_free(tmp_pkg);
             continue;
         }

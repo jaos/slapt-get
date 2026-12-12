@@ -406,6 +406,43 @@ START_TEST(test_odd_package_names)
 }
 END_TEST
 
+START_TEST(test_path_traversal_rejected)
+{
+    const char *record =
+        "PACKAGE NAME:  ../../evil-1-2-3.txz\n"
+        "PACKAGE LOCATION:  ./slackware64/l\n"
+        "PACKAGE SIZE (compressed):  1 K\n"
+        "PACKAGE SIZE (uncompressed):  2 K\n"
+        "PACKAGE DESCRIPTION:\n"
+        "evil: test\n"
+        "\n"
+        "PACKAGE NAME:  good-1.0/x-86_64-1.txz\n"
+        "PACKAGE LOCATION:  ./slackware64/l\n"
+        "PACKAGE SIZE (compressed):  1 K\n"
+        "PACKAGE SIZE (uncompressed):  2 K\n"
+        "PACKAGE DESCRIPTION:\n"
+        "good: test\n"
+        "\n"
+        "PACKAGE NAME:  good-1.0-x86_64-1.txz\n"
+        "PACKAGE LOCATION:  ./slackware64/l\n"
+        "PACKAGE SIZE (compressed):  1 K\n"
+        "PACKAGE SIZE (uncompressed):  2 K\n"
+        "PACKAGE DESCRIPTION:\n"
+        "good: test\n"
+        "\n";
+
+    slapt_vector_t *pkgs = parse_record(record);
+    ck_assert(pkgs != NULL);
+    ck_assert_msg(pkgs->size == 1,
+        "expected 1 package (traversal name and version rejected), got %u",
+        pkgs ? pkgs->size : 0);
+    slapt_pkg_t *pkg = pkgs->items[0];
+    ck_assert_msg(strcmp(pkg->name, "good") == 0, "name: %s", pkg->name);
+    ck_assert_msg(strcmp(pkg->version, "1.0-x86_64-1") == 0, "version: %s", pkg->version);
+    slapt_vector_t_free(pkgs);
+}
+END_TEST
+
 int main(void)
 {
     int number_failed;
@@ -424,6 +461,7 @@ int main(void)
     tcase_add_test(tc, test_huge_pkgdata_size_unknown);
     tcase_add_test(tc, test_version_ordering_overflow_parts);
     tcase_add_test(tc, test_odd_package_names);
+    tcase_add_test(tc, test_path_traversal_rejected);
 
     SRunner *sr = srunner_create(s);
     srunner_run_all(sr, CK_VERBOSE);
