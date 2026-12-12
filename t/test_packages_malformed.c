@@ -283,6 +283,129 @@ START_TEST(test_huge_pkgdata_size_unknown)
 }
 END_TEST
 
+/* Odd-but-real names from Slackware 15.0 PACKAGES.TXT: plus signs,
+ * underscores, _slackNNN version suffixes. */
+START_TEST(test_odd_package_names)
+{
+    const char *record =
+        "PACKAGE NAME:  biff+comsat-0.17-x86_64-4.txz\n"
+        "PACKAGE LOCATION:  ./slackware64/n\n"
+        "PACKAGE SIZE (compressed):  12 K\n"
+        "PACKAGE SIZE (uncompressed):  60 K\n"
+        "PACKAGE MD5:  11111111111111111111111111111111\n"
+        "PACKAGE DESCRIPTION:\n"
+        "biff+comsat: test\n"
+        "\n"
+        "PACKAGE NAME:  QtAV-20210414_305e5404-x86_64-1.txz\n"
+        "PACKAGE LOCATION:  ./slackware64/l\n"
+        "PACKAGE SIZE (compressed):  900 K\n"
+        "PACKAGE SIZE (uncompressed):  3860 K\n"
+        "PACKAGE MD5:  22222222222222222222222222222222\n"
+        "PACKAGE DESCRIPTION:\n"
+        "QtAV: test\n"
+        "\n"
+        "PACKAGE NAME:  aaa_glibc-solibs-2.33-x86_64-5.txz\n"
+        "PACKAGE LOCATION:  ./slackware64/a\n"
+        "PACKAGE SIZE (compressed):  2648 K\n"
+        "PACKAGE SIZE (uncompressed):  14110 K\n"
+        "PACKAGE MD5:  33333333333333333333333333333333\n"
+        "PACKAGE DESCRIPTION:\n"
+        "aaa_glibc-solibs: test\n"
+        "\n"
+        "PACKAGE NAME:  llvm-22.1.3-x86_64-1_slack15.0.txz\n"
+        "PACKAGE LOCATION:  ./extra\n"
+        "PACKAGE SIZE (compressed):  3000 K\n"
+        "PACKAGE SIZE (uncompressed):  10000 K\n"
+        "PACKAGE MD5:  44444444444444444444444444444444\n"
+        "PACKAGE DESCRIPTION:\n"
+        "llvm: test\n"
+        "\n"
+        "PACKAGE NAME:  aspell-de_alt-2.1_1-x86_64-5.txz\n"
+        "PACKAGE LOCATION:  ./extra/aspell-word-lists\n"
+        "PACKAGE SIZE (compressed):  300 K\n"
+        "PACKAGE SIZE (uncompressed):  1000 K\n"
+        "PACKAGE MD5:  55555555555555555555555555555555\n"
+        "PACKAGE DESCRIPTION:\n"
+        "aspell-de_alt: test\n"
+        "\n"
+        "PACKAGE NAME:  kernel-huge-6.12.121-x86_64-1.txz\n"
+        "PACKAGE LOCATION:  ./slackware64/kernels\n"
+        "PACKAGE SIZE (compressed):  100 K\n"
+        "PACKAGE SIZE (uncompressed):  200 K\n"
+        "PACKAGE MD5:  66666666666666666666666666666666\n"
+        "PACKAGE DESCRIPTION:\n"
+        "kernel-huge: test\n"
+        "\n";
+
+    slapt_vector_t *pkgs = parse_record(record);
+    ck_assert(pkgs != NULL);
+    ck_assert(pkgs->size == 6);
+
+    static const struct {
+        const char *name;
+        const char *version;
+    } expected[] = {
+        { "biff+comsat", "0.17-x86_64-4" },
+        { "QtAV", "20210414_305e5404-x86_64-1" },
+        { "aaa_glibc-solibs", "2.33-x86_64-5" },
+        { "llvm", "22.1.3-x86_64-1_slack15.0" },
+        { "aspell-de_alt", "2.1_1-x86_64-5" },
+        { "kernel-huge", "6.12.121-x86_64-1" },
+    };
+
+    slapt_vector_t_foreach (slapt_pkg_t *, pkg, pkgs) {
+        bool found = false;
+        for (size_t i = 0; i < sizeof expected / sizeof expected[0]; i++) {
+            if (strcmp(pkg->name, expected[i].name) == 0) {
+                found = true;
+                ck_assert_msg(strcmp(pkg->version, expected[i].version) == 0,
+                    "version mismatch for %s: got %s, want %s",
+                    pkg->name, pkg->version, expected[i].version);
+                break;
+            }
+        }
+        ck_assert_msg(found, "unexpected package name: %s", pkg->name);
+    }
+
+    const char *checksums =
+        "11111111111111111111111111111111  ./slackware64/n/biff+comsat-0.17-x86_64-4.txz\n"
+        "22222222222222222222222222222222  ./slackware64/l/QtAV-20210414_305e5404-x86_64-1.txz\n"
+        "33333333333333333333333333333333  ./slackware64/a/aaa_glibc-solibs-2.33-x86_64-5.txz\n"
+        "44444444444444444444444444444444  ./extra/llvm-22.1.3-x86_64-1_slack15.0.txz\n"
+        "55555555555555555555555555555555  ./extra/aspell-word-lists/aspell-de_alt-2.1_1-x86_64-5.txz\n";
+
+    FILE *cksum_fh = fmemopen((void *)checksums, strlen(checksums), "r");
+    ck_assert(cksum_fh != NULL);
+    slapt_get_md5sums(pkgs, cksum_fh);
+    fclose(cksum_fh);
+
+    static const struct {
+        const char *name;
+        const char *md5;
+    } expected_md5[] = {
+        { "biff+comsat", "11111111111111111111111111111111" },
+        { "QtAV", "22222222222222222222222222222222" },
+        { "aaa_glibc-solibs", "33333333333333333333333333333333" },
+        { "llvm", "44444444444444444444444444444444" },
+        { "aspell-de_alt", "55555555555555555555555555555555" },
+        { "kernel-huge", "66666666666666666666666666666666" },
+    };
+
+    slapt_vector_t_foreach (slapt_pkg_t *, md5_pkg, pkgs) {
+        for (size_t i = 0; i < sizeof expected_md5 / sizeof expected_md5[0]; i++) {
+            if (strcmp(md5_pkg->name, expected_md5[i].name) == 0) {
+                ck_assert_msg(strcmp(md5_pkg->md5, expected_md5[i].md5) == 0,
+                    "md5 mismatch for %s: got %s, want %s",
+                    md5_pkg->name, md5_pkg->md5, expected_md5[i].md5);
+                break;
+            }
+        }
+    }
+
+    slapt_vector_t_free(pkgs);
+}
+END_TEST
+
 int main(void)
 {
     int number_failed;
@@ -300,6 +423,7 @@ int main(void)
     tcase_add_test(tc, test_huge_size_clamped);
     tcase_add_test(tc, test_huge_pkgdata_size_unknown);
     tcase_add_test(tc, test_version_ordering_overflow_parts);
+    tcase_add_test(tc, test_odd_package_names);
 
     SRunner *sr = srunner_create(s);
     srunner_run_all(sr, CK_VERBOSE);

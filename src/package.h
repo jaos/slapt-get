@@ -16,8 +16,8 @@
  * Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA.
  */
 
-#define SLAPT_PKG_PARSE_REGEX "(.*{1,})\\-(.*[\\-].*[\\-].*)\\.[ti]+[gblxkz]+[ ]{0,}$"
-#define SLAPT_PKG_NAMEVER "(.*{1,})\\-(.*[\\-].*[\\-].*)"
+#define SLAPT_PKG_PARSE_REGEX "(.+)\\-(.*[\\-].*[\\-].*)\\.[ti]+[gblxkz]+[ ]{0,}$"
+#define SLAPT_PKG_NAMEVER "(.+)\\-(.*[\\-].*[\\-].*)"
 #define SLAPT_PKG_VER "(.*)[\\-](.*)[\\-](.*)"
 #define SLAPT_PKG_NAME_PATTERN "^PACKAGE NAME:[ ]{1,}(.+)\\-(.*[\\-].*[\\-].*)(\\.[ti]+[gblzkx]+)[ ]{0,}$"
 #define SLAPT_PKG_MIRROR_PATTERN "^PACKAGE MIRROR:[ ]+(.*)$"
@@ -34,8 +34,8 @@
 #define SLAPT_PKG_LIB_DIR "/var/lib/pkgtools/packages"
 #define SLAPT_ROOT_ENV_NAME "ROOT"
 #define SLAPT_ROOT_ENV_LEN 255
-#define SLAPT_PKG_LOG_PATTERN "^(.*{1,})\\-(.*[\\-].*[\\-].*)"
-#define SLAPT_MD5SUM_REGEX "([a-zA-Z0-9]{1,})[ ]{1,}([a-zA-Z0-9\\/._+\\-]{1,})\\/(.*{1,})\\-(.*[\\-].*[\\-].*)\\.[ti]+[gblzkx]+$"
+#define SLAPT_PKG_LOG_PATTERN "^(.+)\\-(.*[\\-].*[\\-].*)"
+#define SLAPT_MD5SUM_REGEX "([a-zA-Z0-9]{1,})[ ]{1,}([a-zA-Z0-9\\/._+\\-]{1,})\\/(.+)\\-(.*[\\-].*[\\-].*)\\.[ti]+[gblzkx]+$"
 #define SLAPT_REQUIRED_REGEX "^[ ]{0,}([^ \\<\\=\\>]{1,})[ ]{0,}([\\<\\=\\>]+){0,}[ ]{0,}([a-zA-Z0-9\\+\\.\\_\\-]+){0,}[ ]{0,}$"
 #define SLAPT_MD5_STR_LEN 32
 #define SLAPT_PKG_LIST "PACKAGES.TXT"
