@@ -5,7 +5,7 @@ TEST_TMPDIR=$(mktemp -d)
 trap 'echo FAILED at line ${LINENO} >&2;rm -rf ${TEST_TMPDIR};' err
 trap 'rm -rf ${TEST_TMPDIR};' exit
 
-PRIMARY_MIRRORS=" http://www.slackel.gr/repo/x86_64/slackware-current/ https://slackware.uk/slackware/slackware64-current/ https://slackware.osuosl.org/slackware64-current/"
+PRIMARY_MIRRORS=" https://slackware.uk/slackware/slackware64-current/ https://slackware.osuosl.org/slackware64-current/"
 for MIRROR in ${PRIMARY_MIRRORS}; do
     curl --silent --head --fail "${MIRROR}/PACKAGES.TXT" &>/dev/null && break
 done
