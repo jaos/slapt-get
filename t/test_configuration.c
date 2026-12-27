@@ -54,6 +54,16 @@ START_TEST(test_source_trimming)
 }
 END_TEST
 
+START_TEST(test_empty_source)
+{
+    slapt_source_t *src = slapt_source_t_init("   ");
+    ck_assert(src == NULL);
+
+    src = slapt_source_t_init(":PREFERRED");
+    ck_assert(src == NULL);
+}
+END_TEST
+
 Suite *configuration_test_suite(void)
 {
     Suite *s = suite_create("Configuration");
@@ -62,6 +72,7 @@ Suite *configuration_test_suite(void)
     tcase_add_test(tc, test_struct_config);
     tcase_add_test(tc, test_working_dir);
     tcase_add_test(tc, test_source_trimming);
+    tcase_add_test(tc, test_empty_source);
 
     suite_add_tcase(s, tc);
     return s;

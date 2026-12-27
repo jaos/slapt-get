@@ -250,6 +250,13 @@ slapt_source_t *slapt_source_t_init(const char *s)
     }
     slapt_regex_t_free(attribute_regex);
 
+    if (source_len == 0) {
+        free(attribute_string);
+        free(source_string);
+        free(src);
+        return NULL;
+    }
+
     /* now add a trailing / if not already there */
     if (source_string[source_len - 1] == '/') {
         src->url = strndup(source_string, source_len);
