@@ -941,6 +941,10 @@ bool slapt_is_excluded(const slapt_config_t *global_config, const slapt_pkg_t *p
 
 void slapt_get_md5sums(const slapt_vector_t *pkgs, FILE *checksum_file)
 {
+    slapt_vector_t_foreach (slapt_pkg_t *, pkg_to_clear, pkgs) {
+        pkg_to_clear->md5[0] = '\0';
+    }
+
     slapt_regex_t *md5sum_regex = NULL;
     if ((md5sum_regex = slapt_regex_t_init(SLAPT_MD5SUM_REGEX)) == NULL) {
         exit(EXIT_FAILURE);

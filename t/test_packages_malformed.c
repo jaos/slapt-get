@@ -387,8 +387,8 @@ START_TEST(test_odd_package_names)
         { "QtAV", "22222222222222222222222222222222" },
         { "aaa_glibc-solibs", "33333333333333333333333333333333" },
         { "llvm", "44444444444444444444444444444444" },
-        { "aspell-de_alt", "55555555555555555555555555555555" },
-        { "kernel-huge", "66666666666666666666666666666666" },
+        { "aspell-de_alt", "" },
+        { "kernel-huge", "" },
     };
 
     slapt_vector_t_foreach (slapt_pkg_t *, md5_pkg, pkgs) {
