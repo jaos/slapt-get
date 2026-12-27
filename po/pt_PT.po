@@ -378,11 +378,11 @@ msgstr "regex falhou em [%s]\n"
 
 #, c-format
 msgid "regex failed to parse name from [%s]\n"
-msgstr ""
+msgstr "regex não conseguiu analisar o nome a partir de [%s]\n"
 
 #, c-format
 msgid "Invalid package priority: %s\n"
-msgstr ""
+msgstr "Prioridade do pacote inválida: %s\n"
 
 #, c-format
 msgid "regexec failed to parse location\n"
